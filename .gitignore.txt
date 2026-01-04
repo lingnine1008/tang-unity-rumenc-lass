@@ -1,0 +1,12 @@
+# Unity generated
+/Library/
+/obj/
+/Logs/
+/UserSettings/
+/Temp/
+
+# VS/VSCode generated
+/.vs/
+.vsconfig
+*.csproj
+*.sln

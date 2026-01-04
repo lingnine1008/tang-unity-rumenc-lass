@@ -1,0 +1,5 @@
+sceneSetups:
+- path: "Assets/Scripts/Lesson22 \u4EE3\u7801\u63A7\u5236\u97F3\u9891\u6E90/Lesson22.unity"
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0
